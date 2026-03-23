@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dara's Interior Concept | Luxury Interior Decoration</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        luxury: {
+                            gold: '#c5a059',
+                            dark: '#1a1a1a',
+                            charcoal: '#2d2d2d',
+                            accent: '#cd7f32'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Cormorant Garamond', 'serif'],
+                        sans: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@100;200;300;400;500;600&display=swap" rel="stylesheet">
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body class="bg-[#111111] text-white font-sans antialiased overflow-x-hidden">
+
+    <!-- Preloader -->
+    <div id="preloader" class="fixed inset-0 z-[100] flex items-center justify-center bg-luxury-dark transition-opacity duration-700">
+        <div class="relative w-24 h-24">
+            <div class="absolute inset-0 border-2 border-luxury-gold/20 rounded-full"></div>
+            <div class="absolute inset-0 border-t-2 border-luxury-gold rounded-full animate-spin"></div>
+            <div class="absolute inset-0 flex items-center justify-center font-serif text-sm tracking-widest text-luxury-gold uppercase">Dara</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-500 py-6 px-6 md:px-12 bg-transparent">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-3 group">
+                <img src="images/logo.png" alt="Dara's Logo" class="w-16 h-auto group-hover:scale-110 transition-transform duration-300">
+                <div class="flex flex-col">
+                    <span class="font-serif text-xl tracking-[0.2em] uppercase leading-none">Dara's</span>
+                    <span class="font-sans text-[0.6rem] tracking-[0.3em] uppercase text-luxury-gold">Interior Concept</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden lg:flex items-center space-x-10">
+                <a href="#home" class="nav-link font-sans text-xs tracking-[0.2em] uppercase hover:text-luxury-gold transition-colors duration-300 relative py-2">Home</a>
+                <a href="#about" class="nav-link font-sans text-xs tracking-[0.2em] uppercase hover:text-luxury-gold transition-colors duration-300 relative py-2">About</a>
+                <a href="services.html" class="nav-link font-sans text-xs tracking-[0.2em] uppercase hover:text-luxury-gold transition-colors duration-300 relative py-2">Services</a>
+                <a href="portfolio.html" class="nav-link font-sans text-xs tracking-[0.2em] uppercase hover:text-luxury-gold transition-colors duration-300 relative py-2">Portfolio</a>
+                <a href="#contact" class="nav-link font-sans text-xs tracking-[0.2em] uppercase bg-luxury-gold px-6 py-3 text-black font-semibold hover:bg-white transition-all duration-300 ml-4 rounded-sm">Consultation</a>
+            </nav>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-toggle" class="lg:hidden flex flex-col space-y-1.5 focus:outline-none group">
+                <span class="w-8 h-0.5 bg-white group-hover:bg-luxury-gold transition-all duration-300"></span>
+                <span class="w-6 h-0.5 bg-white group-hover:bg-luxury-gold transition-all duration-300 ml-auto"></span>
+                <span class="w-8 h-0.5 bg-white group-hover:bg-luxury-gold transition-all duration-300"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Mobile Sidebar -->
+    <div id="mobile-sidebar" class="fixed inset-0 z-[60] bg-black translate-x-full transition-transform duration-500 lg:hidden">
+        <div class="flex flex-col h-full p-12 justify-center items-center text-center space-y-8">
+            <button id="mobile-sidebar-close" class="absolute top-8 right-8 text-white focus:outline-none">
+                <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <a href="#home" class="mobile-nav-link text-3xl font-serif tracking-widest hover:text-luxury-gold transition-colors">Home</a>
+            <a href="#about" class="mobile-nav-link text-3xl font-serif tracking-widest hover:text-luxury-gold transition-colors">About</a>
+            <a href="services.html" class="mobile-nav-link text-3xl font-serif tracking-widest hover:text-luxury-gold transition-colors">Services</a>
+            <a href="portfolio.html" class="mobile-nav-link text-3xl font-serif tracking-widest hover:text-luxury-gold transition-colors">Portfolio</a>
+            <a href="#contact" class="mobile-nav-link text-3xl font-serif tracking-widest hover:text-luxury-gold transition-colors">Contact</a>
+            
+            <div class="mt-12 flex space-x-6">
+                <a href="#" class="text-white hover:text-luxury-gold transition-colors"><img src="images/social_ic1.png" class="w-6 h-6 invert opacity-50 hover:opacity-100" alt=""></a>
+                <a href="#" class="text-white hover:text-luxury-gold transition-colors"><img src="images/social_ic2.png" class="w-6 h-6 invert opacity-50 hover:opacity-100" alt=""></a>
+                <a href="#" class="text-white hover:text-luxury-gold transition-colors"><img src="images/social_ic3.png" class="w-6 h-6 invert opacity-50 hover:opacity-100" alt=""></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="relative h-screen min-h-[700px] flex items-center overflow-hidden">
+            <!-- Hero Images (Slider Loop) -->
+            <div id="hero-slider" class="absolute inset-0 z-0">
+                 <div class="slider-item absolute inset-0 opacity-0 transition-opacity duration-1000">
+                    <div class="absolute inset-0 bg-black/60 z-10"></div>
+                    <img src="images/sliders/05.jpg" alt="Luxury Interior 3" class="w-full h-full object-cover">
+                </div>
+                <div class="slider-item absolute inset-0 opacity-100 transition-opacity duration-1000">
+                    <div class="absolute inset-0 bg-black/60 z-10"></div>
+                    <img src="images/sliders/01.jpg" alt="Luxury Interior 1" class="w-full h-full object-cover scale-105 transition-transform duration-[10000ms] group-hover:scale-110">
+                </div>
+                <div class="slider-item absolute inset-0 opacity-0 transition-opacity duration-1000">
+                    <div class="absolute inset-0 bg-black/60 z-10"></div>
+                    <img src="images/sliders/02.jpg" alt="Luxury Interior 2" class="w-full h-full object-cover">
+                </div>
+                 <div class="slider-item absolute inset-0 opacity-0 transition-opacity duration-1000">
+                    <div class="absolute inset-0 bg-black/60 z-10"></div>
+                    <img src="images/sliders/03.jpg" alt="Luxury Interior 3" class="w-full h-full object-cover">
+                </div>
+                 <div class="slider-item absolute inset-0 opacity-0 transition-opacity duration-1000">
+                    <div class="absolute inset-0 bg-black/60 z-10"></div>
+                    <img src="images/sliders/04.jpg" alt="Luxury Interior 3" class="w-full h-full object-cover">
+                </div>
+
+            </div>
+
+            <div class="relative z-20 max-w-7xl mx-auto px-6 md:px-12 w-full mt-20">
+                <div class="reveal-up max-w-3xl">
+                    <span class="inline-block px-4 py-1 border border-luxury-gold/50 text-luxury-gold text-[0.6rem] tracking-[0.4em] uppercase mb-8">Established 2016</span>
+                    <h1 class="text-5xl md:text-7xl lg:text-8xl font-serif font-light mb-8 leading-tight">
+                        Elegance is an <br>
+                        <span class="italic text-luxury-gold">Intricate Concept.</span>
+                    </h1>
+                    <p class="text-lg md:text-xl font-light text-gray-300 mb-12 max-w-xl leading-relaxed">
+                        We transform spaces into timeless experiences through luxurious wallpaper, exquisite finishings, and innovative 3D board designs.
+                    </p>
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6">
+                        <a href="#portfolio" class="px-10 py-5 bg-luxury-gold text-black font-semibold tracking-widest uppercase text-xs hover:bg-white transition-all duration-300 rounded-sm inline-block text-center">View Projects</a>
+                        <a href="#contact" class="px-10 py-5 border border-white/30 text-white font-semibold tracking-widest uppercase text-xs hover:bg-white hover:text-black transition-all duration-300 rounded-sm inline-block text-center">Start a Concept</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="absolute bottom-12 left-1/2 -translate-x-1/2 z-20 hidden md:block">
+                <div class="flex flex-col items-center space-y-4">
+                    <span class="text-[0.6rem] tracking-[0.3em] uppercase opacity-40 rotate-90 mb-8">Scroll</span>
+                    <div class="w-px h-16 bg-gradient-to-b from-luxury-gold to-transparent"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-24 md:py-40 bg-[#111111]">
+            <div class="max-w-7xl mx-auto px-6 md:px-12">
+                <div class="grid lg:grid-cols-2 gap-20 items-center">
+                    <div class="relative group reveal-left">
+                        <div class="absolute -top-10 -left-10 w-full h-full border border-luxury-gold/20 -z-10 group-hover:translate-x-4 group-hover:translate-y-4 transition-transform duration-500"></div>
+                        <img src="images/slide03.jpg" alt="About Studio" loading="lazy" class="w-full h-[600px] object-cover grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-700 rounded-sm">
+                        <div class="absolute bottom-8 right-8 bg-luxury-dark p-8 border border-luxury-gold/10 max-w-xs shadow-2xl">
+                            <span class="text-4xl font-serif text-luxury-gold mb-2 block font-bold">10+</span>
+                            <span class="text-[0.6rem] tracking-[0.2em] uppercase text-gray-400">Years of Design Excellence in Nigeria</span>
+                        </div>
+                    </div>
+                    <div class="reveal-right">
+                        <span class="text-luxury-gold text-[0.6rem] tracking-[0.4em] uppercase mb-4 block">The Studio</span>
+                        <h2 class="text-4xl md:text-5xl font-serif mb-8 leading-tight">Where Every Detail <br>Tells a Story</h2>
+                        <p class="text-gray-400 text-lg leading-relaxed mb-8">
+                            At Dara's Interior Concept, we pride ourselves in surpassing the focus of design by delivering luxurious and innovative services that directly correlate to our client's needs. 
+                        </p>
+                        <p class="text-gray-400 text-lg leading-relaxed mb-12">
+                            Each project starts with a <span class="text-white italic">Concept</span>, and each concept is created from a very personal connection with our clients. We take the time to understand your individual needs and apply them throughout the creative process.
+                        </p>
+                        
+                        <div class="grid grid-cols-2 gap-8 border-t border-white/5 pt-12">
+                            <div>
+                                <h4 class="font-serif text-xl mb-2 italic text-luxury-gold">Visionary</h4>
+                                <p class="text-gray-500 text-xs uppercase tracking-widest">Leadership</p>
+                            </div>
+                            <div>
+                                <h4 class="font-serif text-xl mb-2 italic text-luxury-gold">Meticulous</h4>
+                                <p class="text-gray-500 text-xs uppercase tracking-widest">Execution</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="py-24 md:py-40 bg-black relative">
+            <div class="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
+                <div class="text-center mb-24 reveal-up">
+                    <span class="text-luxury-gold text-[0.6rem] tracking-[0.4em] uppercase mb-4 block">Excellence in Craft</span>
+                    <h2 class="text-4xl md:text-5xl font-serif">Curated Services</h2>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <!-- Service 1 -->
+                    <div class="service-card group relative p-10 border border-white/5 bg-luxury-dark hover:border-luxury-gold/30 transition-all duration-500 h-[400px] flex flex-col justify-end overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-60 z-10"></div>
+                        <img src="images/slide09.jpg" loading="lazy" class="absolute inset-0 w-full h-full object-cover z-0 group-hover:scale-110 transition-transform duration-700 opacity-20 group-hover:opacity-40" alt="">
+                        <div class="relative z-20 translate-y-8 group-hover:translate-y-0 transition-transform duration-500">
+                            <span class="text-luxury-gold text-3xl font-serif mb-6 block italic">01.</span>
+                            <h3 class="text-2xl font-serif mb-4">Wallpaper Artistry</h3>
+                            <p class="text-gray-500 text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                Premium wallpaper sales and expert installation with an eye for detailed perfection.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="service-card group relative p-10 border border-white/5 bg-luxury-dark hover:border-luxury-gold/30 transition-all duration-500 h-[400px] flex flex-col justify-end overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-60 z-10"></div>
+                        <img src="images/slide02.jpg" class="absolute inset-0 w-full h-full object-cover z-0 group-hover:scale-110 transition-transform duration-700 opacity-20 group-hover:opacity-40" alt="">
+                        <div class="relative z-20 translate-y-8 group-hover:translate-y-0 transition-transform duration-500">
+                            <span class="text-luxury-gold text-3xl font-serif mb-6 block italic">02.</span>
+                            <h3 class="text-2xl font-serif mb-4">Interior Finishing</h3>
+                            <p class="text-gray-500 text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                Bespoke interior solutions and architectural finishings for luxury homes and offices.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="service-card group relative p-10 border border-white/5 bg-luxury-dark hover:border-luxury-gold/30 transition-all duration-500 h-[400px] flex flex-col justify-end overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-60 z-10"></div>
+                        <img src="images/slide11.jpg" class="absolute inset-0 w-full h-full object-cover z-0 group-hover:scale-110 transition-transform duration-700 opacity-20 group-hover:opacity-40" alt="">
+                        <div class="relative z-20 translate-y-8 group-hover:translate-y-0 transition-transform duration-500">
+                            <span class="text-luxury-gold text-3xl font-serif mb-6 block italic">03.</span>
+                            <h3 class="text-2xl font-serif mb-4">3D Board Design</h3>
+                            <p class="text-gray-500 text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                Modern wall textures and 3D boards that add depth, movement, and sophistication to any room.
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Service 4 -->
+                    <div class="service-card group relative p-10 border border-white/5 bg-luxury-dark hover:border-luxury-gold/30 transition-all duration-500 h-[400px] flex flex-col justify-end overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-60 z-10"></div>
+                        <img src="images/slide12.jpg" class="absolute inset-0 w-full h-full object-cover z-0 group-hover:scale-110 transition-transform duration-700 opacity-20 group-hover:opacity-40" alt="">
+                        <div class="relative z-20 translate-y-8 group-hover:translate-y-0 transition-transform duration-500">
+                            <span class="text-luxury-gold text-3xl font-serif mb-6 block italic">04.</span>
+                            <h3 class="text-2xl font-serif mb-4">Consultancy</h3>
+                            <p class="text-gray-500 text-sm leading-relaxed opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                Expert design advice to help you envision and execute the perfect interior concept.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Branding Text Stroke -->
+            <div class="absolute top-1/2 left-0 w-full text-center -translate-y-1/2 z-0 pointer-events-none opacity-[0.03]">
+                <h2 class="text-[20vw] font-serif uppercase leading-none whitespace-nowrap select-none" style="-webkit-text-stroke: 1px white; color: transparent;">Modern Luxury</h2>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="py-24 md:py-40 bg-[#111111]">
+            <div class="max-w-7xl mx-auto px-6 md:px-12">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-20 space-y-8 md:space-y-0 reveal-up">
+                    <div class="max-w-xl">
+                        <span class="text-luxury-gold text-[0.6rem] tracking-[0.4em] uppercase mb-4 block">Portfolio</span>
+                        <h2 class="text-4xl md:text-5xl font-serif">A Gallery of Inspiration</h2>
+                    </div>
+                    <div class="flex space-x-8">
+                        <button class="portfolio-filter active text-[0.65rem] tracking-[0.4em] uppercase text-luxury-gold border-b border-luxury-gold" data-filter="all">All</button>
+                        <button class="portfolio-filter text-[0.65rem] tracking-[0.4em] uppercase text-gray-500 hover:text-white transition-colors" data-filter="residential">Residential</button>
+                        <button class="portfolio-filter text-[0.65rem] tracking-[0.4em] uppercase text-gray-500 hover:text-white transition-colors" data-filter="commercial">Commercial</button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="portfolio-grid">
+                    <!-- Project 1 -->
+                    <div class="portfolio-item group relative overflow-hidden h-[450px] cursor-pointer reveal-up" data-category="residential" data-img="images/portfolio/01.jpg" data-title="The Obsidian Suite" data-desc="A masterclass in dark minimalism, featuring bespoke textured wallpapers and custom brass accents.">
+                        <img src="images/portfolio/01.jpg" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" alt="">
+                        <div class="absolute inset-0 bg-black/80 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-center items-center text-center p-8">
+                            <span class="text-luxury-gold text-xs tracking-[0.4em] uppercase mb-4 translate-y-8 group-hover:translate-y-0 transition-transform duration-500">Lagos, Nigeria</span>
+                            <h4 class="text-2xl font-serif mb-6 translate-y-8 group-hover:translate-y-0 transition-transform duration-500 delay-75">The Obsidian Suite</h4>
+                            <div class="w-12 h-px bg-luxury-gold mb-8 translate-y-8 group-hover:translate-y-0 transition-transform duration-500 delay-100"></div>
+                            <span class="view-project text-[0.6rem] tracking-[0.3em] uppercase border border-white/20 px-4 py-2 hover:bg-white hover:text-black transition-all font-semibold translate-y-8 group-hover:translate-y-0 transition-transform duration-500 delay-150">View Gallery</span>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="portfolio-item group relative overflow-hidden h-[450px] cursor-pointer reveal-up" data-category="commercial" data-img="images/portfolio/02.jpg" data-title="Skyline Office Concierge" data-desc="Modern workspace design focused on productivity and sophisticated branding using 3D wall elements.">
+                        <img src="images/portfolio/02.jpg" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" alt="">
+                        <div class="absolute inset-0 bg-black/80 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-center items-center text-center p-8">
+                            <span class="text-luxury-gold text-xs tracking-[0.4em] uppercase mb-4 translate-y-8 group-hover:translate-y-0 transition-transform duration-500">Ikoyi</span>
+                            <h4 class="text-2xl font-serif mb-6 translate-y-8 group-hover:translate-y-0 transition-transform duration-500 delay-75">Skyline Office Concierge</h4>
+                            <div class="w-12 h-px bg-luxury-gold mb-8 translate-y-8 group-hover:translate-y-0 transition-transform duration-500 delay-100"></div>
+                            <span class="view-project text-[0.6rem] tracking-[0.3em] uppercase border border-white/20 px-4 py-2 hover:bg-white hover:text-black transition-all font-semibold translate-y-8 group-hover:translate-y-0 transition-transform duration-500 delay-150">View Gallery</span>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="portfolio-item group relative overflow-hidden h-[450px] cursor-pointer reveal-up" data-category="residential" data-img="images/portfolio/03.jpg" data-title="Lumière Residence" data-desc="Light-filled spaces enhanced by delicate metallic finishings and silk-fiber wallpapers.">
+                        <img src="images/portfolio/03.jpg" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" alt="">
+                        <div class="absolute inset-0 bg-black/80 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex flex-col justify-center items-center text-center p-8">
+                            <span class="text-luxury-gold text-xs tracking-[0.4em] uppercase mb-4 translate-y-8 group-hover:translate-y-0 transition-transform duration-500">Lekki Phase 1</span>
+                            <h4 class="text-2xl font-serif mb-6 translate-y-8 group-hover:translate-y-0 transition-transform duration-500 delay-75">Lumière Residence</h4>
+                            <div class="w-12 h-px bg-luxury-gold mb-8 translate-y-8 group-hover:translate-y-0 transition-transform duration-500 delay-100"></div>
+                            <span class="view-project text-[0.6rem] tracking-[0.3em] uppercase border border-white/20 px-4 py-2 hover:bg-white hover:text-black transition-all font-semibold translate-y-8 group-hover:translate-y-0 transition-transform duration-500 delay-150">View Gallery</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Modal -->
+        <div id="project-modal" class="fixed inset-0 z-[100] hidden flex items-center justify-center p-6 md:p-12">
+            <div class="absolute inset-0 bg-black/95 cursor-pointer" id="modal-overlay"></div>
+            <div class="relative z-10 max-w-5xl w-full bg-luxury-dark border border-white/10 flex flex-col md:flex-row h-[80vh] overflow-hidden">
+                <div class="w-full md:w-2/3 h-1/2 md:h-full">
+                    <img id="modal-img" src="" class="w-full h-full object-cover" alt="">
+                </div>
+                <div class="w-full md:w-1/3 p-8 md:p-12 flex flex-col justify-center">
+                    <button id="modal-close" class="absolute top-6 right-6 text-gray-500 hover:text-white transition-colors">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M6 18L18 6M6 6l12 12"></path></svg>
+                    </button>
+                    <span class="text-luxury-gold text-[0.6rem] tracking-[0.4em] uppercase mb-4 block">Project Detail</span>
+                    <h3 id="modal-title" class="text-3xl font-serif mb-6 italic"></h3>
+                    <p id="modal-desc" class="text-gray-400 leading-relaxed mb-12"></p>
+                    <a href="#contact" class="px-8 py-4 bg-luxury-gold text-black text-center font-semibold tracking-widest uppercase text-[0.6rem] hover:bg-white transition-colors" id="modal-cta">Enquire About This Style</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dynamic Process Section -->
+        <section class="py-24 md:py-40 bg-black">
+            <div class="max-w-7xl mx-auto px-6 md:px-12">
+                <div class="text-center mb-24 reveal-up">
+                    <span class="text-luxury-gold text-[0.6rem] tracking-[0.4em] uppercase mb-4 block">Our Method</span>
+                    <h2 class="text-4xl md:text-5xl font-serif">Seamless Execution</h2>
+                </div>
+
+                <div class="grid md:grid-cols-4 gap-12 text-center">
+                    <div class="reveal-up" style="transition-delay: 100ms;">
+                        <span class="text-5xl font-serif text-white/10 mb-6 block">01</span>
+                        <h4 class="text-lg font-serif mb-4 italic text-luxury-gold">Consultation</h4>
+                        <p class="text-gray-500 text-sm leading-relaxed">Discovery call to understand your lifestyle and aesthetic goals.</p>
+                    </div>
+                    <div class="reveal-up" style="transition-delay: 200ms;">
+                        <span class="text-5xl font-serif text-white/10 mb-6 block">02</span>
+                        <h4 class="text-lg font-serif mb-4 italic text-luxury-gold">Concept</h4>
+                        <p class="text-gray-500 text-sm leading-relaxed">Drafting the blueprints and selecting palette-defining materials.</p>
+                    </div>
+                    <div class="reveal-up" style="transition-delay: 300ms;">
+                        <span class="text-5xl font-serif text-white/10 mb-6 block">03</span>
+                        <h4 class="text-lg font-serif mb-4 italic text-luxury-gold">Curation</h4>
+                        <p class="text-gray-500 text-sm leading-relaxed">Procuring world-class wallpapers and 3D boards from global suppliers.</p>
+                    </div>
+                    <div class="reveal-up" style="transition-delay: 400ms;">
+                        <span class="text-5xl font-serif text-white/10 mb-6 block">04</span>
+                        <h4 class="text-lg font-serif mb-4 italic text-luxury-gold">Realization</h4>
+                        <p class="text-gray-500 text-sm leading-relaxed">Precision installation and finishing with white-glove service.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="py-24 md:py-40 bg-[#111111] overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6 md:px-12">
+                <div class="grid lg:grid-cols-2 gap-20 items-center">
+                    <div class="reveal-left">
+                         <span class="text-luxury-gold text-[0.6rem] tracking-[0.4em] uppercase mb-4 block">Voices of Bespoke Luxury</span>
+                         <h2 class="text-4xl md:text-5xl font-serif mb-12">Trusted by the <br>Visionaries</h2>
+                         <div class="relative h-[200px]" id="testimonial-slider">
+                            <div class="testimonial-item absolute inset-0 opacity-100 transition-opacity duration-1000">
+                                <p class="text-xl md:text-2xl font-serif italic text-gray-300 mb-8 leading-relaxed">
+                                    "Dara's team completely redefined what I thought was possible with my living room. Their 3D boards are a masterpiece."
+                                </p>
+                                <span class="font-sans text-[0.65rem] tracking-[0.3em] uppercase text-luxury-gold">— Sarah Adebayo, Art Collector</span>
+                            </div>
+                            <div class="testimonial-item absolute inset-0 opacity-0 transition-opacity duration-1000">
+                                <p class="text-xl md:text-2xl font-serif italic text-gray-300 mb-8 leading-relaxed">
+                                    "Professionalism and artistic vision combined. They are the best in the industry in Nigeria."
+                                </p>
+                                <span class="font-sans text-[0.65rem] tracking-[0.3em] uppercase text-luxury-gold">— Dr. Emeka Nwosu</span>
+                            </div>
+                         </div>
+                    </div>
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-4 reveal-right">
+                        <img src="images/partners01.jpg" class="p-8 border border-white/5 grayscale opacity-30 hover:opacity-100 hover:grayscale-0 transition-all duration-500" alt="Partner">
+                        <img src="images/partners02.jpg" class="p-8 border border-white/5 grayscale opacity-30 hover:opacity-100 hover:grayscale-0 transition-all duration-500" alt="Partner">
+                        <img src="images/partners03.png" class="p-8 border border-white/5 grayscale opacity-30 hover:opacity-100 hover:grayscale-0 transition-all duration-500" alt="Partner">
+                        <img src="images/client.png" class="p-8 border border-white/5 grayscale opacity-30 hover:opacity-100 hover:grayscale-0 transition-all duration-500" alt="Partner">
+                        <img src="images/client2.png" class="p-8 border border-white/5 grayscale opacity-30 hover:opacity-100 hover:grayscale-0 transition-all duration-500" alt="Partner">
+                        <img src="images/partners04.jpg" class="p-8 border border-white/5 grayscale opacity-30 hover:opacity-100 hover:grayscale-0 transition-all duration-500" alt="Partner">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 md:py-40 bg-black">
+            <div class="max-w-7xl mx-auto px-6 md:px-12">
+                <div class="grid lg:grid-cols-2 gap-24">
+                    <div class="reveal-left">
+                        <span class="text-luxury-gold text-[0.6rem] tracking-[0.4em] uppercase mb-4 block">Get In Touch</span>
+                        <h2 class="text-4xl md:text-5xl font-serif mb-12 italic">Begin Your <br>Transformation</h2>
+                        
+                        <div class="space-y-12">
+                            <div>
+                                <h4 class="text-[0.6rem] tracking-[0.4em] uppercase text-gray-500 mb-4">Studio Address</h4>
+                                <p class="text-lg font-serif">Suit B 172, Road 6, Ikota Shopping Complex, <br>Lekki - Epe Expressway, Lagos.</p>
+                            </div>
+                            <div>
+                                <h4 class="text-[0.6rem] tracking-[0.4em] uppercase text-gray-500 mb-4">Direct Lines</h4>
+                                <p class="text-lg font-serif">(+234) 81 1919 1093<br>(+234) 81 8068 1045</p>
+                            </div>
+                            <div>
+                                <h4 class="text-[0.6rem] tracking-[0.4em] uppercase text-gray-500 mb-4">Email Inquiry</h4>
+                                <p class="text-lg font-serif hover:text-luxury-gold transition-colors underline decoration-luxury-gold/30 underline-offset-8">info@darasinteriorconcept.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-luxury-dark/50 p-10 md:p-16 border border-white/5 reveal-right">
+                        <form id="contact-form" class="space-y-8">
+                            <div class="space-y-4">
+                                <label class="text-[0.6rem] tracking-[0.4em] uppercase text-gray-500 block">Full Name</label>
+                                <input type="text" name="name" required class="w-full bg-transparent border-b border-white/10 py-4 focus:outline-none focus:border-luxury-gold transition-colors font-serif text-xl" placeholder="Alexander Morgan">
+                            </div>
+                            <div class="space-y-4">
+                                <label class="text-[0.6rem] tracking-[0.4em] uppercase text-gray-500 block">Email Address</label>
+                                <input type="email" name="email" required class="w-full bg-transparent border-b border-white/10 py-4 focus:outline-none focus:border-luxury-gold transition-colors font-serif text-xl" placeholder="alex@luxury.com">
+                            </div>
+                            <div class="space-y-4">
+                                <label class="text-[0.6rem] tracking-[0.4em] uppercase text-gray-500 block">Tell us about your project</label>
+                                <textarea name="message" rows="4" required class="w-full bg-transparent border-b border-white/10 py-4 focus:outline-none focus:border-luxury-gold transition-colors font-serif text-xl resize-none" placeholder="I am looking for..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full bg-luxury-gold text-black font-semibold tracking-[0.3em] uppercase py-6 hover:bg-white transition-all duration-300 rounded-sm">
+                                <span id="btn-text">Send Message</span>
+                                <span id="btn-loader" class="hidden">Sending...</span>
+                            </button>
+                            <div id="form-feedback" class="text-center text-xs tracking-widest uppercase mt-4 hidden"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-12 bg-[#0a0a0a] border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 flex flex-col md:flex-row justify-between items-center space-y-8 md:space-y-0">
+            <div class="flex items-center space-x-3 grayscale opacity-60">
+                <img src="images/logo.png" alt="Dara's Logo" class="w-12 h-auto ">
+                <span class="font-serif text-sm tracking-widest uppercase">Dara's <span class="text-luxury-gold font-sans text-[0.6rem]">Interior</span></span>
+            </div>
+            
+            <div class="flex space-x-8 text-[0.6rem] tracking-[0.3em] uppercase text-gray-600">
+                <a href="privacy.html" class="hover:text-luxury-gold transition-colors">Privacy</a>
+                <a href="terms.html" class="hover:text-luxury-gold transition-colors">Terms</a>
+                <a href="cookies.html" class="hover:text-luxury-gold transition-colors">Cookies</a>
+            </div>
+
+            <div class="text-[0.6rem] tracking-[0.2em] uppercase text-gray-600">
+                &copy; 2026 Dara's Interior Concept. Curated by Elite Designs.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom jQuery Interactions -->
+    <script>
+        $(document).ready(function() {
+            // Remove Preloader
+            setTimeout(function() {
+                $('#preloader').addClass('opacity-0');
+                setTimeout(() => $('#preloader').remove(), 700);
+            }, 1000);
+
+            // Scroll-based Effects (Sticky Header & Reveal Animations)
+            $(window).scroll(function() {
+                if ($(this).scrollTop() > 50) {
+                    $('#main-header').addClass('bg-black/90 py-4 shadow-xl border-b border-white/5');
+                } else {
+                    $('#main-header').removeClass('bg-black/90 py-4 shadow-xl border-b border-white/5');
+                }
+
+                $('.reveal-up, .reveal-left, .reveal-right').each(function() {
+                    let bottom_of_object = $(this).offset().top + $(this).outerHeight() / 4;
+                    let bottom_of_window = $(window).scrollTop() + $(window).height();
+                    if (bottom_of_window > bottom_of_object) {
+                         $(this).removeClass('opacity-0 translate-y-10 -translate-x-10 translate-x-10')
+                                .addClass('opacity-100 translate-y-0 translate-x-0');
+                    }
+                });
+            });
+
+            // Initial state for Reveal elements
+            $('.reveal-up').addClass('opacity-0 translate-y-10 transition-all duration-1000 ease-out');
+            $('.reveal-left').addClass('opacity-0 -translate-x-10 transition-all duration-1000 ease-out');
+            $('.reveal-right').addClass('opacity-0 translate-x-10 transition-all duration-1000 ease-out');
+            $(window).trigger('scroll');
+
+            // Mobile Menu Toggle
+            $('#mobile-menu-toggle').click(function() {
+                $('#mobile-sidebar').removeClass('translate-x-full');
+            });
+
+            $('#mobile-sidebar-close, .mobile-nav-link').click(function() {
+                $('#mobile-sidebar').addClass('translate-x-full');
+            });
+
+            // Hero Slider
+            let currentSlide = 0;
+            const slides = $('.slider-item');
+            setInterval(function() {
+                slides.eq(currentSlide).removeClass('opacity-100').addClass('opacity-0');
+                currentSlide = (currentSlide + 1) % slides.length;
+                slides.eq(currentSlide).removeClass('opacity-0').addClass('opacity-100');
+            }, 5000);
+
+            // Testimonial Slider
+            let currentTestimonial = 0;
+            const testimonials = $('.testimonial-item');
+            setInterval(function() {
+                testimonials.eq(currentTestimonial).removeClass('opacity-100').addClass('opacity-0');
+                currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+                testimonials.eq(currentTestimonial).removeClass('opacity-0').addClass('opacity-100');
+            }, 6000);
+
+            // Portfolio Modal Logic
+            $('.portfolio-item').click(function() {
+                window.location.href = 'portfolio.html';
+            });
+
+            $('#modal-close, #modal-overlay').click(function() {
+                $('#project-modal').addClass('hidden').removeClass('flex');
+                $('body').removeClass('overflow-hidden');
+            });
+
+            // Portfolio Filters
+            $('.portfolio-filter').click(function() {
+                $('.portfolio-filter').removeClass('active text-luxury-gold border-b border-luxury-gold').addClass('text-gray-500');
+                $(this).addClass('active text-luxury-gold border-b border-luxury-gold').removeClass('text-gray-500');
+                
+                const filter = $(this).data('filter');
+                if (filter === 'all') {
+                    $('.portfolio-item').fadeIn(500);
+                } else {
+                    $('.portfolio-item').hide();
+                    $(`.portfolio-item[data-category="${filter}"]`).fadeIn(500);
+                }
+            });
+
+            // Smooth Scroll
+            $('a[href^="#"]').on('click', function(e) {
+                e.preventDefault();
+                let target = $(this.hash);
+                if (target.length) {
+                    $('html, body').animate({
+                        scrollTop: target.offset().top - 80
+                    }, 1000);
+                }
+            });
+
+            // Ajax Contact Form
+            $('#contact-form').submit(function(e) {
+                e.preventDefault();
+                const $form = $(this);
+                const $btnText = $('#btn-text');
+                const $btnLoader = $('#btn-loader');
+                const $feedback = $('#form-feedback');
+
+                $btnText.hide();
+                $btnLoader.show();
+                $form.find('input, textarea, button').prop('disabled', true);
+
+                // Simulate Ajax Request
+                setTimeout(function() {
+                    $btnLoader.hide();
+                    $btnText.show();
+                    $feedback.removeClass('hidden text-red-500').addClass('text-luxury-gold').text('Your concept request has been sent successfully.');
+                    $feedback.fadeIn();
+                    $form.trigger('reset');
+                    $form.find('input, textarea, button').prop('disabled', false);
+                    
+                    setTimeout(() => $feedback.fadeOut(), 5000);
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html>

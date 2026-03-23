@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Dara's Interior Concept | Bespoke Luxury Solutions</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        luxury: {
+                            gold: '#c5a059',
+                            dark: '#1a1a1a',
+                            charcoal: '#2d2d2d',
+                            accent: '#cd7f32'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['Cormorant Garamond', 'serif'],
+                        sans: ['Montserrat', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Montserrat:wght@100;200;300;400;500;600&display=swap" rel="stylesheet">
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body class="bg-[#111111] text-white font-sans antialiased overflow-x-hidden">
+
+    <!-- Preloader -->
+    <div id="preloader" class="fixed inset-0 z-[100] flex items-center justify-center bg-luxury-dark transition-opacity duration-700">
+        <div class="relative w-24 h-24">
+            <div class="absolute inset-0 border-2 border-luxury-gold/20 rounded-full"></div>
+            <div class="absolute inset-0 border-t-2 border-luxury-gold rounded-full animate-spin"></div>
+            <div class="absolute inset-0 flex items-center justify-center font-serif text-sm tracking-widest text-luxury-gold uppercase">Dara</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-500 py-6 px-6 md:px-12 bg-black/90 shadow-xl border-b border-white/5">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+            <a href="index.html" class="flex items-center space-x-3 group">
+                <img src="images/logo.png" alt="Dara's Logo" class="w-16 h-auto  group-hover:scale-110 transition-transform duration-300">
+                <div class="flex flex-col">
+                    <span class="font-serif text-xl tracking-[0.2em] uppercase leading-none">Dara's</span>
+                    <span class="font-sans text-[0.6rem] tracking-[0.3em] uppercase text-luxury-gold">Interior Concept</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden lg:flex items-center space-x-10">
+                <a href="index.html#home" class="nav-link font-sans text-xs tracking-[0.2em] uppercase hover:text-luxury-gold transition-colors duration-300 relative py-2">Home</a>
+                <a href="index.html#about" class="nav-link font-sans text-xs tracking-[0.2em] uppercase hover:text-luxury-gold transition-colors duration-300 relative py-2">About</a>
+                <a href="services.html" class="nav-link font-sans text-xs tracking-[0.2em] uppercase text-luxury-gold border-b border-luxury-gold transition-colors duration-300 relative py-2">Services</a>
+                <a href="portfolio.html" class="nav-link font-sans text-xs tracking-[0.2em] uppercase hover:text-luxury-gold transition-colors duration-300 relative py-2">Portfolio</a>
+                <a href="index.html#contact" class="nav-link font-sans text-xs tracking-[0.2em] uppercase bg-luxury-gold px-6 py-3 text-black font-semibold hover:bg-white transition-all duration-300 ml-4 rounded-sm">Consultation</a>
+            </nav>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-toggle" class="lg:hidden flex flex-col space-y-1.5 focus:outline-none group">
+                <span class="w-8 h-0.5 bg-white group-hover:bg-luxury-gold transition-all duration-300"></span>
+                <span class="w-6 h-0.5 bg-white group-hover:bg-luxury-gold transition-all duration-300 ml-auto"></span>
+                <span class="w-8 h-0.5 bg-white group-hover:bg-luxury-gold transition-all duration-300"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Sidebar -->
+    <div id="mobile-sidebar" class="fixed inset-0 z-[60] bg-black translate-x-full transition-transform duration-500 lg:hidden">
+        <div class="flex flex-col h-full p-12 justify-center items-center text-center space-y-8">
+            <button id="mobile-sidebar-close" class="absolute top-8 right-8 text-white focus:outline-none">
+                <svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M6 18L18 6M6 6l12 12"></path></svg>
+            </button>
+            <a href="index.html#home" class="mobile-nav-link text-3xl font-serif tracking-widest hover:text-luxury-gold transition-colors">Home</a>
+            <a href="index.html#about" class="mobile-nav-link text-3xl font-serif tracking-widest hover:text-luxury-gold transition-colors">About</a>
+            <a href="services.html" class="mobile-nav-link text-3xl font-serif tracking-widest text-luxury-gold hover:text-luxury-gold transition-colors">Services</a>
+            <a href="portfolio.html" class="mobile-nav-link text-3xl font-serif tracking-widest hover:text-luxury-gold transition-colors">Portfolio</a>
+            <a href="index.html#contact" class="mobile-nav-link text-3xl font-serif tracking-widest hover:text-luxury-gold transition-colors">Contact</a>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="pt-40 pb-20 bg-luxury-dark/50 border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 text-center reveal-up">
+            <span class="text-luxury-gold text-[0.6rem] tracking-[0.4em] uppercase mb-4 block">Excellence in Craft</span>
+            <h1 class="text-5xl md:text-7xl font-serif mb-8">Bespoke Services</h1>
+            <p class="max-w-2xl mx-auto text-gray-400 text-lg leading-relaxed font-light">
+                We specialize in transforming environments through precision artistry, curated materials, and visionary design.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services Detail Section -->
+    <main class="py-24 md:py-40">
+        <div class="max-w-7xl mx-auto px-6 md:px-12 space-y-32">
+            
+            <!-- Service 1: Wallpaper -->
+            <div class="grid lg:grid-cols-2 gap-20 items-center reveal-up">
+                <div class="relative group">
+                    <img src="images/slide09.jpg" alt="Wallpaper Installation" class="w-full h-[500px] object-cover rounded-sm grayscale group-hover:grayscale-0 transition-all duration-700">
+                    <div class="absolute -bottom-10 -right-10 w-64 h-64 border border-luxury-gold/20 -z-10 group-hover:translate-x-4 group-hover:translate-y-4 transition-transform duration-500"></div>
+                </div>
+                <div>
+                    <span class="text-luxury-gold font-serif text-3xl italic mb-6 block">01.</span>
+                    <h2 class="text-4xl font-serif mb-8">Wallpaper Sales & Expert Installation</h2>
+                    <p class="text-gray-400 text-lg leading-relaxed mb-8">
+                        Our curated collection of premium wallpapers is sourced from world-class designers, offering a spectrum of textures, patterns, and finishes that define the character of a room.
+                    </p>
+                    <ul class="space-y-4 mb-12">
+                        <li class="flex items-center space-x-4">
+                            <span class="w-1.5 h-1.5 bg-luxury-gold rounded-full"></span>
+                            <span class="text-gray-300 text-sm tracking-wide uppercase">Luxury Silk & Fabric Wallcoverings</span>
+                        </li>
+                        <li class="flex items-center space-x-4">
+                            <span class="w-1.5 h-1.5 bg-luxury-gold rounded-full"></span>
+                            <span class="text-gray-300 text-sm tracking-wide uppercase">Bespoke Mural Artistry</span>
+                        </li>
+                        <li class="flex items-center space-x-4">
+                            <span class="w-1.5 h-1.5 bg-luxury-gold rounded-full"></span>
+                            <span class="text-gray-300 text-sm tracking-wide uppercase">Precision Seamless Installation</span>
+                        </li>
+                    </ul>
+                    <a href="index.html#contact" class="inline-block border-b border-luxury-gold pb-1 text-xs tracking-[0.3em] uppercase hover:text-luxury-gold transition-colors font-semibold">Inquire About Wallpaper</a>
+                </div>
+            </div>
+
+            <!-- Service 2: Finishing -->
+            <div class="grid lg:grid-cols-2 gap-20 items-center reveal-up">
+                <div class="lg:order-2 relative group">
+                    <img src="images/slide02.jpg" alt="Interior Finishing" class="w-full h-[500px] object-cover rounded-sm grayscale group-hover:grayscale-0 transition-all duration-700">
+                    <div class="absolute -top-10 -left-10 w-64 h-64 border border-luxury-gold/20 -z-10 group-hover:-translate-x-4 group-hover:-translate-y-4 transition-transform duration-500"></div>
+                </div>
+                <div class="lg:order-1">
+                    <span class="text-luxury-gold font-serif text-3xl italic mb-6 block">02.</span>
+                    <h2 class="text-4xl font-serif mb-8">Interior Finishings & Bespoke Designs</h2>
+                    <p class="text-gray-400 text-lg leading-relaxed mb-8">
+                        We execute entire project house finishes with an eye for detailed perfection. Our solutions harmonize architectural elements with lifestyle requirements.
+                    </p>
+                    <ul class="space-y-4 mb-12">
+                        <li class="flex items-center space-x-4">
+                            <span class="w-1.5 h-1.5 bg-luxury-gold rounded-full"></span>
+                            <span class="text-gray-300 text-sm tracking-wide uppercase">Custom Architectural Moulding</span>
+                        </li>
+                        <li class="flex items-center space-x-4">
+                            <span class="w-1.5 h-1.5 bg-luxury-gold rounded-full"></span>
+                            <span class="text-gray-300 text-sm tracking-wide uppercase">Bespoke Ceiling Treatments</span>
+                        </li>
+                        <li class="flex items-center space-x-4">
+                            <span class="w-1.5 h-1.5 bg-luxury-gold rounded-full"></span>
+                            <span class="text-gray-300 text-sm tracking-wide uppercase">Turnkey Project Execution</span>
+                        </li>
+                    </ul>
+                    <a href="index.html#contact" class="inline-block border-b border-luxury-gold pb-1 text-xs tracking-[0.3em] uppercase hover:text-luxury-gold transition-colors font-semibold">Start Project Concept</a>
+                </div>
+            </div>
+
+            <!-- Service 3: 3D Boards -->
+            <div class="grid lg:grid-cols-2 gap-20 items-center reveal-up">
+                <div class="relative group">
+                    <img src="images/slide11.jpg" alt="3D Boards" class="w-full h-[500px] object-cover rounded-sm grayscale group-hover:grayscale-0 transition-all duration-700">
+                    <div class="absolute -bottom-10 -right-10 w-64 h-64 border border-luxury-gold/20 -z-10 group-hover:translate-x-4 group-hover:translate-y-4 transition-transform duration-500"></div>
+                </div>
+                <div>
+                    <span class="text-luxury-gold font-serif text-3xl italic mb-6 block">03.</span>
+                    <h2 class="text-4xl font-serif mb-8">Innovative 3D Boards</h2>
+                    <p class="text-gray-400 text-lg leading-relaxed mb-8">
+                        Elevate your walls into a sculpture. Our 3D wall panels add dramatic depth and modern textures that play with light and shadow.
+                    </p>
+                    <p class="text-gray-400 text-lg leading-relaxed mb-12">
+                        Commonly used in feature walls for living rooms, boardrooms, and receptions, these boards are a masterpiece in contemporary interior design.
+                    </p>
+                    <a href="index.html#contact" class="inline-block border-b border-luxury-gold pb-1 text-xs tracking-[0.3em] uppercase hover:text-luxury-gold transition-colors font-semibold">Explore 3D Textures</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-24 bg-[#0a0a0a] border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 md:px-12">
+            <div class="grid md:grid-cols-4 gap-12 mb-20">
+                <div class="col-span-2">
+                    <a href="index.html" class="flex items-center space-x-3 mb-8">
+                        <img src="images/logo.png" alt="Logo" class="w-16 h-auto ">
+                        <span class="font-serif text-2xl tracking-[0.2em] uppercase">Dara's <span class="text-luxury-gold font-sans text-[0.6rem] block tracking-[0.4em]">Interior Concept</span></span>
+                    </a>
+                    <p class="text-gray-500 max-w-sm leading-relaxed">
+                        Redefining luxurious living through innovative interior concepts and meticulous craftsmanship since 2016.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-[0.6rem] tracking-[0.4em] uppercase text-gray-500 mb-8 font-bold">Navigation</h4>
+                    <ul class="space-y-4 text-xs tracking-[0.2em] uppercase text-gray-400">
+                        <li><a href="index.html#home" class="hover:text-luxury-gold transition-colors">Home</a></li>
+                        <li><a href="services.html" class="text-luxury-gold transition-colors">Services</a></li>
+                        <li><a href="portfolio.html" class="hover:text-luxury-gold transition-colors">Portfolio</a></li>
+                        <li><a href="index.html#contact" class="hover:text-luxury-gold transition-colors">Consultation</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-[0.6rem] tracking-[0.4em] uppercase text-gray-500 mb-8 font-bold">Legal</h4>
+                    <ul class="space-y-4 text-xs tracking-[0.2em] uppercase text-gray-400">
+                        <li><a href="privacy.html" class="hover:text-luxury-gold transition-colors">Privacy Policy</a></li>
+                        <li><a href="terms.html" class="hover:text-luxury-gold transition-colors">Terms of Service</a></li>
+                        <li><a href="cookies.html" class="hover:text-luxury-gold transition-colors">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0 text-[0.6rem] tracking-[0.2em] uppercase text-gray-600">
+                <span>&copy; 2026 Dara's Interior Concept. All Rights Reserved.</span>
+                <div class="flex space-x-6">
+                    <a href="#" class="hover:text-white transition-colors">Instagram</a>
+                    <a href="#" class="hover:text-white transition-colors">LinkedIn</a>
+                    <a href="#" class="hover:text-white transition-colors">Twitter</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        $(document).ready(function() {
+            // Remove Preloader
+            setTimeout(function() {
+                $('#preloader').addClass('opacity-0');
+                setTimeout(() => $('#preloader').remove(), 700);
+            }, 1000);
+
+            // Scroll animations
+            $(window).scroll(function() {
+                $('.reveal-up').each(function() {
+                    let bottom_of_object = $(this).offset().top + $(this).outerHeight() / 4;
+                    let bottom_of_window = $(window).scrollTop() + $(window).height();
+                    if (bottom_of_window > bottom_of_object) {
+                        $(this).removeClass('opacity-0 translate-y-10').addClass('opacity-100 translate-y-0');
+                    }
+                });
+            });
+
+            $('.reveal-up').addClass('opacity-0 translate-y-10 transition-all duration-1000 ease-out');
+            $(window).trigger('scroll');
+
+            // Mobile Menu
+            $('#mobile-menu-toggle').click(() => $('#mobile-sidebar').removeClass('translate-x-full'));
+            $('#mobile-sidebar-close, .mobile-nav-link').click(() => $('#mobile-sidebar').addClass('translate-x-full'));
+        });
+    </script>
+
+</body>
+</html>
